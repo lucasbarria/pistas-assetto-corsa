@@ -1,0 +1,21 @@
+{
+  "name": "Ruta Complementaria B - Río Grande (ida)",
+  "description": "De Río Grande hacia Bella Vista. 10 km de la Ruta Complementaria B (Tierra del Fuego), del km 7,5 al 17,5 desde la RN3. Trazado de OpenStreetMap y relieve real (Terrain Tiles). Piso supuesto: barro y tierra mojada, con 15 % de nieve y hielo.",
+  "tags": [
+    "point to point",
+    "rally",
+    "mud",
+    "snow",
+    "ice"
+  ],
+  "geotags": [
+    "-53.88879",
+    "-67.91165"
+  ],
+  "country": "",
+  "city": "",
+  "length": "10076m",
+  "width": "6.5m",
+  "pitboxes": "4",
+  "run": ""
+}

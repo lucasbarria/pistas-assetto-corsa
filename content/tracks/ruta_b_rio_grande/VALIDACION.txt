@@ -1,0 +1,20 @@
+VALIDACIÓN DEL TRAMO CONTRA LOS DATOS DE ELEVACIÓN
+
+Largo: 10.08 km · 5039 puntos del eje cada 2.0 m
+Procedencia de la altura: Terrarium (SRTM) 100 %
+Confianza: alta 0 % · media 0 % · baja 100 % (baja = modelo de 30 m: no mide cunetas, bordes ni baches)
+Sin dato: 0 puntos · picos del modelo corregidos al descargar: 0
+
+Camino generado vs. dato medido (el dato original no se modifica; las ediciones se guardan aparte):
+  desvío de altura: promedio 0.10 m · máximo 0.46 m (km 6.22)
+  desvío de pendiente longitudinal (en 10 m): promedio 0.8 % · máximo 3.6 %
+  pendiente transversal (bombeo/peralte): promedio 0.1 % · máximo 3.3 % — estimada, no medida
+  ancho: 5.1–9.0 m (promedio 8.1 m) — estimado salvo donde se midió en el satélite o se editó
+  correcciones manuales: 30 (11.88 km afectados)
+
+ZONAS PARA REVISAR: 0 — ninguna
+
+Umbrales: quiebre 0.22 · pend 0.18 · desvio 2 · pico 3 · peralte 0.08 · ancho 0.5 · piso 0.06
+Nada de esto se corrige solo: las pendientes fuertes y quiebres que el dato también muestra son reales y se dejan.
+
+Aprobado por el usuario antes de exportar: no (exportado sin aprobar)
