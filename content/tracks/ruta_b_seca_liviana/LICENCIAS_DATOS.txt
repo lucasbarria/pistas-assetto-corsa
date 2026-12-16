@@ -1,0 +1,36 @@
+Fuentes usadas para generar ESTA pista (generado al exportar, según lo que se usó en esta exportación).
+
+DATOS DE MAPAS:
+- Calles, agua y edificios: © colaboradores de OpenStreetMap, vía OpenFreeMap.
+  Licencia: ODbL 1.0 (Open Database License). Atribución obligatoria: «© colaboradores de OpenStreetMap». Una base de datos derivada se comparte con la misma licencia [licencia declarada]
+
+ELEVACIÓN:
+- Elevación: Terrain Tiles Terrarium (AWS Open Data / Mapzen).
+  Licencia: datos abiertos de AWS Open Data; la licencia de cada fuente que los compone no está verificada en el repo [LICENCIA NO VERIFICADA]
+
+TEXTURAS:
+- Texturas, máscaras y objetos generados por la app (procedurales: terreno, franjas, cartelería, alambrados, edificios).
+  Licencia: propias del generador [propia]
+- Detalle del ripio del camino: det_ripio_T_tierra_8m_test33.dds, derivado de det_ripio_T.dds del paquete RBR 7006 (origen del original no documentado).
+  Licencia: licencia no verificada — no redistribuir sin revisar [LICENCIA NO VERIFICADA]
+- Detalle fino del pack DDS local (carpeta «texture» de Drive, autor Nikolas) — 29 archivos.
+  Licencia: permiso verbal del autor confirmado por Lucas el 18/11/2026, no verificado por escrito — no redistribuir sin revisar [PERMISO VERBAL, NO VERIFICADO POR ESCRITO]
+
+FOTOGRAFÍAS:
+- Cuneta y talud: texturas armadas con fotos propias de Lucas Barria (IMG_7013, IMG_7022).
+  Licencia: propia del autor del proyecto (declarado en docs, sin manifiesto por archivo) [propia]
+- Tiles de bordes tf_* (cordón, cuneta, pasto, coirón): texturas claude_v1 hechas con fotos propias de Lucas (Parque Nacional).
+  Licencia: propia del autor del proyecto, según assets/biblioteca/README.md [propia]
+- Fotos de suelos y árboles de Tierra del Fuego incluidas en la app (assets_ui/foto_*.webp): autor y origen no documentados.
+  Licencia: licencia no verificada — no redistribuir sin revisar [LICENCIA NO VERIFICADA]
+
+OBJETOS 3D:
+- Mallas y texturas de la Biblioteca claude_v1 (lengas, piedras): hechas con fotos propias de Lucas (Parque Nacional).
+  Licencia: propia del autor del proyecto, según assets/biblioteca/README.md (borrador, sin manifiesto por archivo) [propia]
+
+USADO SOLO PARA ANALIZAR (no incluido):
+- Satélite Esri World Imagery (y Sentinel-2): solo para analizar (ancho del camino, piso, bosque). Ningún píxel de esas imágenes está en la pista.
+  Licencia: no se redistribuye [no incluido en la pista]
+
+ATENCIÓN: 4 fuente(s) sin licencia verificada para redistribuir (marcadas arriba). Antes de publicar o compartir la pista, revisalas o reemplazalas.
+Detalle y estado de cada asset: docs/LICENCIAS_ASSETS.md del generador.
