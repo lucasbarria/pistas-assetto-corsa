@@ -13,7 +13,6 @@ Va del km 7,5 al 17,5 contando desde la RN3. El trazado es el real (OpenStreetMa
 - **Casas:** ubicación y contorno de OpenStreetMap, con el aspecto tomado como referencia de imágenes públicas. Los modelos son propios y aproximados.
 - **Alcantarillas, alambrados y accesos:** ubicados mirando imágenes satelitales. El diseño de las alcantarillas es inventado.
 - **Carteles:** inventados. No reflejan la señalización real de la ruta.
-- En cada alcantarilla el camino sube unos 20 cm en un lomo suave, y a los costados hay una zanja con la boca del caño.
 - Las casas y los cabezales de alcantarilla son sólidos; los alambrados y carteles se atraviesan.
 
 ### Requisitos
