@@ -1,0 +1,146 @@
+MATERIALES DE LA PISTA — una sola definición por superficie (la clave KEY de surfaces.ini)
+
+Física: FRICTION (agarre, igual en todas las direcciones: AC no separa longitudinal y lateral), DAMPING (frena el auto: resistencia a la rodadura), SIN_HEIGHT/SIN_LENGTH (vibración del piso).
+Geometría: cuánto de cada irregularidad lleva la malla del camino (1 = ripio normal): ondul(ación), rut (huellas), berm (bordo de grava), corrug (serrucho), hole (baches), deep (pozos hondos), mound (montoncitos), erosion, water (surcos), morro, patch (parches de asfalto).
+Entre dos superficies, la geometría cambia de a poco en ~16 m; en la textura, ripio, tierra y barro comparten la tira continua del camino (la foto de ripio) y asfalto, mojado, nieve y hielo usan su propio material con borde neto.
+
+ROAD — Asfalto
+  Asfalto: ondulaciones suaves, parches de reparación con escalón de pocos mm, pozos solo si está muy gastado.
+  física: FRICTION 0.99 · DAMPING 0 · SIN 0 / 0
+  geometría: ondul 0.25 · rut 0.12 · berm 0.00 · corrug 0.00 · hole 0.12 · deep 0.25 · mound 0.00 · erosion 0.00 · water 0.00 · morro 0.25 · patch 1.00
+  detalle de la biblioteca: det_road
+
+WET — Mojado
+  Asfalto mojado: misma forma que el asfalto, menos agarre.
+  física: FRICTION 0.78 · DAMPING 0 · SIN 0 / 0
+  geometría: ondul 0.25 · rut 0.12 · berm 0.00 · corrug 0.00 · hole 0.15 · deep 0.25 · mound 0.00 · erosion 0.00 · water 0.30 · morro 0.25 · patch 1.00
+
+GRAVEL — Ripio (huellas firmes)
+  Ripio compactado: huellas firmes, lomo central, serrucho en frenadas, baches y pozos ocasionales.
+  física: FRICTION 0.9 · DAMPING 0 · SIN 0.002 / 0.6
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_road
+
+STONY — Pedregoso (huellas)
+  Piso pedregoso: cantos grandes y medianos sobre tierra compactada; huellas firmes, piso irregular.
+  física: FRICTION 0.85 · DAMPING 0 · SIN 0.003 / 0.4
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.40 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_road_e
+
+STONYL — Pedregoso suelto (lomo y bordes)
+  Piso pedregoso suelto (lomo y bordes): piedras sueltas.
+  física: FRICTION 0.78 · DAMPING 0 · SIN 0.005 / 0.35
+  geometría: ondul 1.20 · rut 0.60 · berm 1.20 · corrug 1.10 · hole 0.90 · deep 1.00 · mound 2.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_road_e
+
+DSLOPE — Cuneta: talud interior de ripio suelto
+  Talud interior de la cuneta: ripio suelto que viene del camino, poco agarre (te chupa hacia la cuneta).
+  física: FRICTION 0.72 · DAMPING 0.01 · SIN 0.004 / 0.5
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_loose
+
+DBOT — Cuneta: fondo de tierra blanda
+  Fondo de la cuneta: tierra fina asentada, blanda, frena mucho (DAMPING alto).
+  física: FRICTION 0.62 · DAMPING 0.08 · SIN 0.006 / 0.5
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_ditch
+
+DWALL — Cuneta: talud exterior de tierra firme
+  Talud exterior de la cuneta: tierra firme y empinada; con velocidad se golpea y cuesta subir.
+  física: FRICTION 0.7 · DAMPING 0.03 · SIN 0.004 / 0.6
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_dirt
+
+BLOOSE — Borde: franja de ripio suelto
+  Franja de ripio suelto del borde (piedras más grandes y redondeadas): menos agarre y algo de freno.
+  física: FRICTION 0.74 · DAMPING 0.01 · SIN 0.005 / 0.35
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_loose
+
+BANQ — Banquina ancha (tierra y ripio)
+  Banquina ancha de tierra y ripio compactado (tipo C): se puede pisar, agarre algo menor que el ripio.
+  física: FRICTION 0.76 · DAMPING 0.005 · SIN 0.004 / 0.5
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_dirt
+
+CORDON — Cordón de tierra removida
+  Cordón de tierra removida por la máquina: si te subís, salto o golpe; frena.
+  física: FRICTION 0.62 · DAMPING 0.04 · SIN 0.008 / 0.4
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_dirt
+
+GRAVELN — Ripio normal
+  Ripio normal: entre la huella y el lomo, algo de grava suelta.
+  física: FRICTION 0.82 · DAMPING 0 · SIN 0.003 / 0.5
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_road
+
+BANK — Banco de ripio (afuera de la curva)
+  Banco de ripio suelto afuera de la curva: pesado, frena y con poco agarre lateral.
+  física: FRICTION 0.66 · DAMPING 0.05 · SIN 0.006 / 0.4
+  geometría: ondul 1.20 · rut 0.50 · berm 1.50 · corrug 1.20 · hole 0.70 · deep 1.00 · mound 2.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_road
+
+STONYN — Pedregoso normal
+  Pedregoso normal: entre la huella y el lomo.
+  física: FRICTION 0.82 · DAMPING 0 · SIN 0.004 / 0.35
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.40 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_road_e
+
+STONYB — Banco pedregoso (afuera de la curva)
+  Banco pedregoso afuera de la curva: piedras grandes sueltas.
+  física: FRICTION 0.66 · DAMPING 0.05 · SIN 0.006 / 0.35
+  geometría: ondul 1.20 · rut 0.50 · berm 1.40 · corrug 1.20 · hole 0.80 · deep 1.00 · mound 2.20 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_road_e
+
+LOOSE — Ripio suelto y piedras (centro y bordes)
+  Ripio suelto y grueso: más piedras y montoncitos, bordos de grava, serrucho marcado; huellas menos hundidas.
+  física: FRICTION 0.78 · DAMPING 0 · SIN 0.003 / 0.5
+  geometría: ondul 1.20 · rut 0.60 · berm 1.50 · corrug 1.30 · hole 0.80 · deep 1.00 · mound 1.80 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_road
+
+CLAY — Tierra arcillosa
+  Tierra compactada (algo húmeda): huellas más hondas, más baches, charcos y surcos de agua; menos piedras.
+  física: FRICTION 0.79 · DAMPING 0.004 · SIN 0.005 / 0.65
+  geometría: ondul 1.00 · rut 1.35 · berm 1.00 · corrug 0.60 · hole 1.25 · deep 1.00 · mound 0.60 · erosion 1.30 · water 1.30 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_dirt
+
+MUD — Barro
+  Barro: huellas muy hondas, pozos y ondulación fuerte; casi sin piedras.
+  física: FRICTION 0.55 · DAMPING 0.02 · SIN 0.012 / 0.9
+  geometría: ondul 1.50 · rut 1.80 · berm 1.00 · corrug 0.30 · hole 1.50 · deep 1.30 · mound 0.30 · erosion 1.20 · water 1.60 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_dirt
+
+SNOW — Nieve
+  Nieve pisada: huellas marcadas, superficie blanda.
+  física: FRICTION 0.5 · DAMPING 0.004 · SIN 0.006 / 0.8
+  geometría: ondul 0.60 · rut 1.20 · berm 0.40 · corrug 0.20 · hole 0.30 · deep 0.20 · mound 0.20 · erosion 0.00 · water 0.00 · morro 0.50 · patch 0.00
+
+ICE — Hielo
+  Hielo: casi liso.
+  física: FRICTION 0.25 · DAMPING 0 · SIN 0 / 0
+  geometría: ondul 0.30 · rut 0.30 · berm 0.00 · corrug 0.00 · hole 0.10 · deep 0.00 · mound 0.00 · erosion 0.00 · water 0.00 · morro 0.30 · patch 0.00
+
+GRASS — Pasto
+  Pasto (banquina, talud, terreno).
+  física: FRICTION 0.6 · DAMPING 0.03 · SIN 0.01 / 0.7
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_grass
+
+DITCH — Cuneta
+  Cuneta.
+  física: FRICTION 0.55 · DAMPING 0.12 · SIN 0.012 / 0.6
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_ditch
+
+SOFT — Cuneta blanda (barro y agua)
+  Cuneta con barro y agua.
+  física: FRICTION 0.45 · DAMPING 0.35 · SIN 0.02 / 0.8
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_ditch
+
+ROCK — Roca
+  Roca.
+  física: FRICTION 0.85 · DAMPING 0 · SIN 0.015 / 0.6
+  geometría: ondul 1.00 · rut 1.00 · berm 1.00 · corrug 1.00 · hole 1.00 · deep 1.00 · mound 1.00 · erosion 1.00 · water 1.00 · morro 1.00 · patch 0.00
+  detalle de la biblioteca: det_rock
